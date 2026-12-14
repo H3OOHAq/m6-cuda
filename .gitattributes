@@ -1,0 +1,4 @@
+research/** -text
+comparison/** -text
+*.bin binary
+*.dat binary

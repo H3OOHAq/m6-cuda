@@ -1,0 +1,9 @@
+*.exe
+*.zip
+__pycache__/
+fresh/
+vendor/
+pairs*.bin
+*.obj
+*.pdb
+.env
