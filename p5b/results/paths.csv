@@ -1,0 +1,3 @@
+method,n,censored,final_second_moment,fast_final_bit_differences,fast_hit_differences,ref,different_first_hits,max_final_abs_diff,max_state_energy_drift
+M6I,294912,63851,0.8705081815583524,0,0,,,,
+P5B,294912,63851,0.8705081815583524,0,0,M6I,0,2.5237034684266746e-12,
